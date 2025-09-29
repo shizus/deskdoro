@@ -1,8 +1,8 @@
-# 🍅 Pomodoro Desktop Timer - Implementation Summary
+# 🍅 Deskdoro Desktop Timer - Implementation Summary
 
 ## Project Overview
 
-I've successfully implemented a complete Python desktop Pomodoro timer application following the AI agent plan. The application includes all requested features:
+I've successfully implemented a complete Python desktop Deskdoro timer application following the AI agent plan. The application includes all requested features:
 
 ### ✅ Core Features Implemented
 
@@ -47,7 +47,7 @@ I've successfully implemented a complete Python desktop Pomodoro timer applicati
 
 ### 📁 Project Structure
 ```
-pomodoro-app/
+deskdoro-app/
 ├── pyproject.toml          # Project configuration & dependencies
 ├── README.md              # Documentation
 ├── EXAMPLE.md             # Usage examples
@@ -75,12 +75,12 @@ pomodoro-app/
 
 ### 🏗️ Component Design
 
-1. **State Machine (`PomodoroStateMachine`)**
+1. **State Machine (`DeskdoroStateMachine`)**
    - Qt-based with signal/slot communication
    - Phase management (IDLE → FOCUS → SHORT_REST/LONG_REST)
    - Override system for manual phase control
    - Accurate timing using `time.monotonic()`
-   - Automatic pomodoro counting
+   - Automatic deskdoro counting
 
 2. **Configuration Manager (`ConfigManager`)**
    - Dot notation access (`config.get('sound.volume')`)
@@ -136,7 +136,7 @@ pomodoro-app/
 
 ### Installation
 ```powershell
-cd c:\Users\gl617474\repos\alarm
+cd <path-to-deskdoro-project>
 pip install -e .
 ```
 
@@ -144,7 +144,7 @@ pip install -e .
 ```powershell
 python -m app.main
 # or
-pomodoro  # (if PATH is configured)
+deskdoro  # (if PATH is configured)
 ```
 
 ### Testing
@@ -162,7 +162,7 @@ python test_app.py
 - **Phase Indicators**: Color-coded phase labels (Focus=red, Short Break=green, Long Break=blue)
 - **Progress Bar**: Visual progress indication
 - **Control Buttons**: Start/Pause/Stop/Skip with intelligent state management
-- **Stats Display**: Completed pomodoros counter and next phase preview
+- **Stats Display**: Completed deskdoros counter and next phase preview
 - **Override Controls**: Dropdown to manually select next phase
 
 ### Settings Dialog
@@ -181,7 +181,7 @@ python test_app.py
 
 ✅ **Load task description**: Configurable through settings dialog
 ✅ **Configurable timers**: Focus, short rest, long rest durations
-✅ **Long rest intervals**: Every X pomodoros (configurable)
+✅ **Long rest intervals**: Every X deskdoros (configurable)
 ✅ **Runtime override**: Dropdown menu to change next phase
 ✅ **Desktop notifications**: Windows toast notifications with fallbacks
 ✅ **Sound alerts**: System sounds + custom file support

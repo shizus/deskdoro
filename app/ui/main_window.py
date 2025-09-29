@@ -1,4 +1,4 @@
-"""Main window for the Pomodoro application."""
+"""Main window for the Deskdoro application."""
 
 import sys
 from pathlib import Path
@@ -58,10 +58,9 @@ class MainWindow(QMainWindow):
         self._update_display()
         
         logger.info("MainWindow initialized")
-    
-    def _setup_ui(self) -> None:
+      def _setup_ui(self) -> None:
         """Set up the user interface."""
-        self.setWindowTitle("Pomodoro Timer")
+        self.setWindowTitle("Deskdoro Timer")
         self.setMinimumSize(400, 500)
         self.resize(450, 550)
         
@@ -71,9 +70,8 @@ class MainWindow(QMainWindow):
         layout = QVBoxLayout(central_widget)
         layout.setSpacing(20)
         layout.setContentsMargins(30, 30, 30, 30)
-        
-        # Title
-        title_label = QLabel("🍅 Pomodoro Timer")
+          # Title
+        title_label = QLabel("🍅 Deskdoro Timer")
         title_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
         title_font = QFont()
         title_font.setPointSize(18)
@@ -118,8 +116,7 @@ class MainWindow(QMainWindow):
         # Stats section
         stats_group = QGroupBox("Session Stats")
         stats_layout = QGridLayout(stats_group)
-        
-        stats_layout.addWidget(QLabel("Pomodoros Completed:"), 0, 0)
+          stats_layout.addWidget(QLabel("Deskdoros Completed:"), 0, 0)
         self.pomodoro_counter = QLabel("0")
         self.pomodoro_counter.setAlignment(Qt.AlignmentFlag.AlignRight)
         stats_layout.addWidget(self.pomodoro_counter, 0, 1)
@@ -352,11 +349,10 @@ class MainWindow(QMainWindow):
     def _on_phase_changed(self, old_phase: TimerPhase, new_phase: TimerPhase) -> None:
         """Handle phase change."""
         self._update_display()
-        
-        # Update tray icon tooltip
+          # Update tray icon tooltip
         if self.tray_icon:
             phase_name = new_phase.name.replace('_', ' ').title()
-            self.tray_icon.setToolTip(f"Pomodoro Timer - {phase_name}")
+            self.tray_icon.setToolTip(f"Deskdoro Timer - {phase_name}")
     
     def _on_state_changed(self, old_state: TimerState, new_state: TimerState) -> None:
         """Handle state change."""
@@ -365,13 +361,12 @@ class MainWindow(QMainWindow):
     def _on_time_updated(self, remaining_seconds: int) -> None:
         """Handle time update."""
         self._update_display()
-        
-        # Update tray icon tooltip with remaining time
+          # Update tray icon tooltip with remaining time
         if self.tray_icon:
             minutes = remaining_seconds // 60
             seconds = remaining_seconds % 60
             phase_name = self.state_machine.current_phase.name.replace('_', ' ').title()
-            self.tray_icon.setToolTip(f"Pomodoro Timer - {phase_name} ({minutes:02d}:{seconds:02d})")
+            self.tray_icon.setToolTip(f"Deskdoro Timer - {phase_name} ({minutes:02d}:{seconds:02d})")
     
     def _on_phase_completed(self, completed_phase: TimerPhase) -> None:
         """Handle phase completion."""

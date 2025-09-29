@@ -1,4 +1,4 @@
-"""Main entry point for the Pomodoro Timer application."""
+"""Main entry point for the Deskdoro Timer application."""
 
 import sys
 import logging
@@ -14,11 +14,10 @@ from .ui.main_window import MainWindow
 def setup_logging() -> None:
     """Set up logging configuration."""
     # Create logs directory
-    logs_dir = Path.home() / 'AppData' / 'Roaming' / 'PomodoroApp' / 'logs'
+    logs_dir = Path.home() / 'AppData' / 'Roaming' / 'DeskdoroApp' / 'logs'
     logs_dir.mkdir(parents=True, exist_ok=True)
-    
-    # Configure logging
-    log_file = logs_dir / 'pomodoro.log'
+      # Configure logging
+    log_file = logs_dir / 'deskdoro.log'
     logging.basicConfig(
         level=logging.INFO,
         format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
@@ -36,14 +35,13 @@ def main():
     # Set up logging first
     setup_logging()
     logger = logging.getLogger(__name__)
-    
-    logger.info("Starting Pomodoro Timer application")
+      logger.info("Starting Deskdoro Timer application")
     
     # Create QApplication
     app = QApplication(sys.argv)
-    app.setApplicationName("Pomodoro Timer")
+    app.setApplicationName("Deskdoro Timer")
     app.setApplicationVersion("0.1.0")
-    app.setOrganizationName("Pomodoro App")
+    app.setOrganizationName("Deskdoro App")
     
     # Set application icon (optional)
     try:

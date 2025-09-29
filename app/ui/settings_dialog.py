@@ -1,4 +1,4 @@
-"""Settings dialog for the Pomodoro application."""
+"""Settings dialog for the Deskdoro application."""
 
 from pathlib import Path
 from typing import Optional
@@ -19,7 +19,7 @@ from ..services.sound import SoundService
 logger = logging.getLogger(__name__)
 
 class SettingsDialog(QDialog):
-    """Settings dialog for configuring the Pomodoro timer."""
+    """Settings dialog for configuring the Deskdoro timer."""
     
     def __init__(self, config_manager: ConfigManager, 
                  notification_service: NotificationService,
@@ -37,10 +37,9 @@ class SettingsDialog(QDialog):
         self._load_values()
         
         logger.info("Settings dialog opened")
-    
-    def _setup_ui(self) -> None:
+      def _setup_ui(self) -> None:
         """Set up the user interface."""
-        self.setWindowTitle("Pomodoro Timer Settings")
+        self.setWindowTitle("Deskdoro Timer Settings")
         self.setModal(True)
         self.resize(500, 600)
         
@@ -123,7 +122,7 @@ class SettingsDialog(QDialog):
         self.long_rest_interval_spin = QSpinBox()
         self.long_rest_interval_spin.setMinimum(1)
         self.long_rest_interval_spin.setMaximum(20)
-        self.long_rest_interval_spin.setSuffix(" pomodoros")
+        self.long_rest_interval_spin.setSuffix(" deskdoros")
         duration_layout.addRow("Long Rest Interval:", self.long_rest_interval_spin)
         
         layout.addWidget(duration_group)

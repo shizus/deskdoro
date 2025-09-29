@@ -1,4 +1,4 @@
-"""Tests for the Pomodoro state machine."""
+"""Tests for the Deskdoro state machine."""
 
 import pytest
 import tempfile
@@ -140,18 +140,17 @@ class TestPomodoroStateMachine:
         """Test long rest interval logic."""
         # Set custom long rest interval
         config_manager.set('long_rest_interval', 3)
-        
-        # Test at different pomodoro counts
-        state_machine.completed_pomodoros = 2
+          # Test at different deskdoro counts
+        state_machine.completed_deskdoros = 2
         assert state_machine._should_take_long_rest() == False
         
-        state_machine.completed_pomodoros = 3
+        state_machine.completed_deskdoros = 3
         assert state_machine._should_take_long_rest() == True
         
-        state_machine.completed_pomodoros = 6
+        state_machine.completed_deskdoros = 6
         assert state_machine._should_take_long_rest() == True
         
-        state_machine.completed_pomodoros = 7
+        state_machine.completed_deskdoros = 7
         assert state_machine._should_take_long_rest() == False
     
     def test_override_system(self, state_machine):

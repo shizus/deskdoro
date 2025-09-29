@@ -1,6 +1,6 @@
-# Pomodoro Desktop App
+# Deskdoro Desktop App
 
-A desktop Pomodoro timer application built with Python and PySide6.
+A desktop Deskdoro timer application built with Python and PySide6.
 
 ## Features
 
@@ -27,7 +27,7 @@ pytest
 ## Usage
 
 ```bash
-pomodoro
+deskdoro
 ```
 
 Or run directly:

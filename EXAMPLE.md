@@ -1,12 +1,12 @@
-# Example: Running the Pomodoro Timer
+# Example: Running the Deskdoro Timer
 
-This example shows how to run the Pomodoro Timer application.
+This example shows how to run the Deskdoro Timer application.
 
 ## Quick Start
 
 1. **Install the application:**
    ```bash
-   cd c:\Users\gl617474\repos\alarm
+   cd <path-to-deskdoro-project>
    pip install -e .
    ```
 
@@ -33,7 +33,7 @@ This example shows how to run the Pomodoro Timer application.
 
 ## Configuration
 
-Settings are stored in: `%APPDATA%\PomodoroApp\config.json`
+Settings are stored in: `%APPDATA%\DeskdoroApp\config.json`
 
 Example configuration:
 ```json

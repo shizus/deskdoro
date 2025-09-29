@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pomodoro-app"
+name = "deskdoro-app"
 version = "0.1.0"
-description = "Desktop Pomodoro Timer Application"
+description = "Desktop Deskdoro Timer Application"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -25,4 +25,4 @@ where = ["."]
 include = ["app*"]
 
 [project.scripts]
-pomodoro = "app.main:main"
+deskdoro = "app.main:main"
