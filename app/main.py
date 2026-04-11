@@ -35,7 +35,7 @@ def main():
     # Set up logging first
     setup_logging()
     logger = logging.getLogger(__name__)
-      logger.info("Starting Deskdoro Timer application")
+    logger.info("Starting Deskdoro Timer application")
     
     # Create QApplication
     app = QApplication(sys.argv)

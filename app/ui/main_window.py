@@ -58,7 +58,8 @@ class MainWindow(QMainWindow):
         self._update_display()
         
         logger.info("MainWindow initialized")
-      def _setup_ui(self) -> None:
+
+    def _setup_ui(self) -> None:
         """Set up the user interface."""
         self.setWindowTitle("Deskdoro Timer")
         self.setMinimumSize(400, 500)
@@ -116,7 +117,7 @@ class MainWindow(QMainWindow):
         # Stats section
         stats_group = QGroupBox("Session Stats")
         stats_layout = QGridLayout(stats_group)
-          stats_layout.addWidget(QLabel("Deskdoros Completed:"), 0, 0)
+        stats_layout.addWidget(QLabel("Deskdoros Completed:"), 0, 0)
         self.pomodoro_counter = QLabel("0")
         self.pomodoro_counter.setAlignment(Qt.AlignmentFlag.AlignRight)
         stats_layout.addWidget(self.pomodoro_counter, 0, 1)

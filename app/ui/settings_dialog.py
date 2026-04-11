@@ -37,7 +37,8 @@ class SettingsDialog(QDialog):
         self._load_values()
         
         logger.info("Settings dialog opened")
-      def _setup_ui(self) -> None:
+
+    def _setup_ui(self) -> None:
         """Set up the user interface."""
         self.setWindowTitle("Deskdoro Timer Settings")
         self.setModal(True)
